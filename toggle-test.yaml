@@ -1,0 +1,8 @@
+appId: host.exp.exponent # This is the official App ID for Expo Go
+---
+
+- assertVisible: "Hello it's me i'm back!"  # Checks the starting state
+- tapOn: "Click ME!"                        # The ghost taps your button
+- assertVisible: "AAAH, YES I WAS CLICKED!" # Checks that the text changed
+- tapOn: "Click ME!"                        # Taps it again
+- assertVisible: "Hello it's me i'm back!" # Verifies it changed back

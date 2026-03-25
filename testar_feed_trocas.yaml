@@ -1,0 +1,22 @@
+appId: host.exp.exponent # ID do Expo Go
+---
+- assertVisible: "EduCycle"
+- assertVisible: "Available Products"
+
+# Passo 1: O utilizador ativa o filtro de trocas
+- tapOn: "Swaps Only"
+
+# Passo 2: O sistema garante que os itens apenas de venda desapareceram
+- assertNotVisible: "Matemática A - 10.° Ano"
+- assertNotVisible: "Física 11.° Ano - Resnick"
+
+# Passo 3: O utilizador faz scroll pela lista filtrada para ver tudo
+- scroll
+
+# Passo 4: O sistema garante que os itens de troca continuam visíveis mesmo após o scroll
+- assertVisible: "Sebenta Cálculo II"
+
+- tapOn: "Swaps Only"
+
+- assertVisible: "Matemática A - 10.° Ano"
+- assertVisible: "Física 11.° Ano - Resnick"
