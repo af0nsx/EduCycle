@@ -1,0 +1,22 @@
+appId: host.exp.exponent
+---
+- assertVisible:
+    id: signup-screen
+
+- tapOn:
+    id: signup-email-input
+- inputText: "teste@fe.up.pt"
+
+- tapOn:
+    id: signup-password-input
+- inputText: "123456"
+
+- hideKeyboard
+
+- tapOn:
+    id: signup-submit-button
+
+- extendedWaitUntil:
+    visible:
+      id: home-screen
+    timeout: 5000
