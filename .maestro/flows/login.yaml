@@ -1,0 +1,22 @@
+appId: com.anonymous.T3
+---
+- launchApp
+- assertVisible: "Login"
+
+- tapOn:
+    id: "email-input"
+- inputText: "testuser@example.com"
+- pressKey: Enter
+
+- tapOn:
+    id: "password-input"
+- inputText: "supersecret123"
+
+- tapOn:
+    point: 50%, 15%
+
+- tapOn:
+    id: "login-button"
+
+- assertVisible: ".*Logged in successfully!.*"
+- tapOn: "OK"
