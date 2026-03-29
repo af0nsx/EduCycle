@@ -10,6 +10,7 @@
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
+    "test:search": "jest __tests__/HomeScreen.search.test.jsx",
     "e2e": "maestro test .maestro/flows/"
   },
   "dependencies": {
