@@ -1,0 +1,263 @@
+appId: com.anonymous.T3
+---
+
+- launchApp
+- extendedWaitUntil:
+    visible: "EduCycle"
+    timeout: 20000
+- assertVisible: "Recently Added"
+- assertVisible: "Matemática A – 10.º Ano"
+- assertVisible: "Física 11.º Ano – Resnick"
+- assertVisible: "Calculadora Gráfica TI-84"
+- assertVisible: "Apontamentos Química Org."
+- assertVisible: "Mecânica dos Fluidos"
+- assertVisible: "Português 12.º Ano"
+
+# Scroll and verify all items sequentially
+- scrollUntilVisible:
+    element: "Biologia e Geologia 10"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "História A – 11.º Ano"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Introdução à Programação"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Cálculo Diferencial e Integral"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Régua de Cálculo Vintage"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Álgebra Linear – Gilbert Strang"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Química Orgânica – Clayden"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Apontamentos Termodinâmica"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Filosofia 12.º Ano"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Microscópio de Bolso"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Economia – Mankiw 9ª Ed."
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Introdução ao Direito"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Estatística para Engenharia"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Inglês Técnico – Murphy"
+    direction: DOWN
+
+# Scroll back to top for the next tests
+- scrollUntilVisible:
+    element: "Matemática A – 10.º Ano"
+    direction: UP
+
+
+- tapOn:
+    id: "search-bar"
+- inputText: "Resnick"
+- waitForAnimationToEnd
+- extendedWaitUntil:
+    visible: "Física 11.º Ano – Resnick"
+    timeout: 5000
+- assertNotVisible: "Matemática A – 10.º Ano"
+- assertNotVisible: "Calculadora Gráfica TI-84"
+- assertNotVisible: "Apontamentos Química Org."
+- assertNotVisible: "Mecânica dos Fluidos"
+- assertNotVisible: "Português 12.º Ano"
+- assertNotVisible: "Biologia e Geologia 10"
+- assertNotVisible: "História A – 11.º Ano"
+- assertNotVisible: "Introdução à Programação"
+- assertNotVisible: "Cálculo Diferencial e Integral"
+- assertNotVisible: "Régua de Cálculo Vintage"
+- assertNotVisible: "Álgebra Linear – Gilbert Strang"
+- assertNotVisible: "Química Orgânica – Clayden"
+- assertNotVisible: "Apontamentos Termodinâmica"
+- assertNotVisible: "Filosofia 12.º Ano"
+- assertNotVisible: "Microscópio de Bolso"
+- assertNotVisible: "Economia – Mankiw 9ª Ed."
+- assertNotVisible: "Introdução ao Direito"
+- assertNotVisible: "Estatística para Engenharia"
+- assertNotVisible: "Inglês Técnico – Murphy"
+
+- eraseText: 50
+- waitForAnimationToEnd
+# Verify page 1 is restored
+- extendedWaitUntil:
+    visible: "Matemática A – 10.º Ano" # 1
+    timeout: 5000
+- assertVisible: "Física 11.º Ano – Resnick" # 2
+- assertVisible: "Calculadora Gráfica TI-84" # 3
+- assertVisible: "Apontamentos Química Org." # 4
+- assertVisible: "Mecânica dos Fluidos" # 5
+- assertVisible: "Português 12.º Ano" # 6
+
+# Scroll and verify all items sequentially
+- scrollUntilVisible:
+    element: "Biologia e Geologia 10"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "História A – 11.º Ano"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Introdução à Programação"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Cálculo Diferencial e Integral"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Régua de Cálculo Vintage"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Álgebra Linear – Gilbert Strang"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Química Orgânica – Clayden"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Apontamentos Termodinâmica"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Filosofia 12.º Ano"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Microscópio de Bolso"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Economia – Mankiw 9ª Ed."
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Introdução ao Direito"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Estatística para Engenharia"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Inglês Técnico – Murphy"
+    direction: DOWN
+
+# Scroll back to top for the next tests
+- scrollUntilVisible:
+    element: "Matemática A – 10.º Ano"
+    direction: UP
+
+
+- tapOn:
+    id: "search-bar"
+- inputText: "ISEP"
+- waitForAnimationToEnd
+- extendedWaitUntil:
+    visible: "Calculadora Gráfica TI-84"
+    timeout: 5000
+- assertNotVisible: "Matemática A – 10.º Ano"
+- assertNotVisible: "Física 11.º Ano – Resnick"
+- assertNotVisible: "Apontamentos Química Org."
+- assertNotVisible: "Mecânica dos Fluidos"
+- assertNotVisible: "Português 12.º Ano"
+- assertNotVisible: "Biologia e Geologia 10"
+- assertNotVisible: "História A – 11.º Ano"
+- assertNotVisible: "Introdução à Programação"
+- assertNotVisible: "Cálculo Diferencial e Integral"
+- assertVisible: "Régua de Cálculo Vintage"
+- assertNotVisible: "Álgebra Linear – Gilbert Strang"
+- assertNotVisible: "Química Orgânica – Clayden"
+- assertNotVisible: "Apontamentos Termodinâmica"
+- assertNotVisible: "Filosofia 12.º Ano"
+- assertNotVisible: "Microscópio de Bolso"
+- assertNotVisible: "Economia – Mankiw 9ª Ed."
+- assertNotVisible: "Introdução ao Direito"
+- assertNotVisible: "Estatística para Engenharia"
+- assertNotVisible: "Inglês Técnico – Murphy"
+
+
+- eraseText: 50
+- inputText: "linear"
+- waitForAnimationToEnd
+- extendedWaitUntil:
+    visible: "Álgebra Linear – Gilbert Strang"
+    timeout: 5000
+- assertNotVisible: "Matemática A – 10.º Ano"
+- assertNotVisible: "Física 11.º Ano – Resnick"
+- assertNotVisible: "Calculadora Gráfica TI-84"
+- assertNotVisible: "Apontamentos Química Org."
+- assertNotVisible: "Mecânica dos Fluidos"
+- assertNotVisible: "Português 12.º Ano"
+- assertNotVisible: "Biologia e Geologia 10"
+- assertNotVisible: "História A – 11.º Ano"
+- assertNotVisible: "Introdução à Programação"
+- assertNotVisible: "Cálculo Diferencial e Integral"
+- assertNotVisible: "Régua de Cálculo Vintage"
+- assertNotVisible: "Química Orgânica – Clayden"
+- assertNotVisible: "Apontamentos Termodinâmica"
+- assertNotVisible: "Filosofia 12.º Ano"
+- assertNotVisible: "Microscópio de Bolso"
+- assertNotVisible: "Economia – Mankiw 9ª Ed."
+- assertNotVisible: "Introdução ao Direito"
+- assertNotVisible: "Estatística para Engenharia"
+- assertNotVisible: "Inglês Técnico – Murphy"
+
+
+- eraseText: 50
+- inputText: "Intro"
+- waitForAnimationToEnd
+- extendedWaitUntil:
+    visible: "Introdução à Programação"
+    timeout: 5000
+- assertVisible: "Introdução ao Direito"
+- assertNotVisible: "Matemática A – 10.º Ano"
+- assertNotVisible: "Física 11.º Ano – Resnick"
+- assertNotVisible: "Calculadora Gráfica TI-84"
+- assertNotVisible: "Apontamentos Química Org."
+- assertNotVisible: "Mecânica dos Fluidos"
+- assertNotVisible: "Português 12.º Ano"
+- assertNotVisible: "Biologia e Geologia 10"
+- assertNotVisible: "História A – 11.º Ano"
+- assertNotVisible: "Cálculo Diferencial e Integral"
+- assertNotVisible: "Régua de Cálculo Vintage"
+- assertNotVisible: "Álgebra Linear – Gilbert Strang"
+- assertNotVisible: "Química Orgânica – Clayden"
+- assertNotVisible: "Apontamentos Termodinâmica"
+- assertNotVisible: "Filosofia 12.º Ano"
+- assertNotVisible: "Microscópio de Bolso"
+- assertNotVisible: "Economia – Mankiw 9ª Ed."
+- assertNotVisible: "Estatística para Engenharia"
+- assertNotVisible: "Inglês Técnico – Murphy"
+
+
+- eraseText: 50
+- inputText: "zzznomatch99999"
+- waitForAnimationToEnd
+- extendedWaitUntil:
+    visible:
+      id: "empty-state-text"
+    timeout: 5000
+- assertNotVisible: "Matemática A – 10.º Ano"
+- assertNotVisible: "Física 11.º Ano – Resnick"
+- assertNotVisible: "Calculadora Gráfica TI-84"
+- assertNotVisible: "Apontamentos Química Org."
+- assertNotVisible: "Mecânica dos Fluidos"
+- assertNotVisible: "Português 12.º Ano"
+- assertNotVisible: "Biologia e Geologia 10"
+- assertNotVisible: "História A – 11.º Ano"
+- assertNotVisible: "Introdução à Programação"
+- assertNotVisible: "Cálculo Diferencial e Integral"
+- assertNotVisible: "Régua de Cálculo Vintage"
+- assertNotVisible: "Álgebra Linear – Gilbert Strang"
+- assertNotVisible: "Química Orgânica – Clayden"
+- assertNotVisible: "Apontamentos Termodinâmica"
+- assertNotVisible: "Filosofia 12.º Ano"
+- assertNotVisible: "Microscópio de Bolso"
+- assertNotVisible: "Economia – Mankiw 9ª Ed."
+- assertNotVisible: "Introdução ao Direito"
+- assertNotVisible: "Estatística para Engenharia"
+- assertNotVisible: "Inglês Técnico – Murphy"
