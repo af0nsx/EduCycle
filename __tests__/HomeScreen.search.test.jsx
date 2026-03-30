@@ -28,7 +28,11 @@ jest.mock('expo-status-bar', () => ({
 }));
 
 // Mock react-native's Image to avoid network calls during tests
-jest.mock('react-native/Libraries/Image/Image', () => 'Image');
+jest.mock('react-native', () => {
+  const RN = jest.requireActual('react-native');
+  RN.Image = 'Image';
+  return RN;
+});
 
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 
@@ -187,14 +191,14 @@ describe('US-02 — Search Feature', () => {
     // Confirm pagination is active: items beyond page 1 are not shown
     expect(screen.queryByText('Álgebra Linear – Gilbert Strang')).toBeNull(); // item 12
 
-    // When: user types a broad query that matches many items
-    typeInSearch('Ano');
+    // When: user types a broad query that matches many items > PAGE_SIZE (e.g., 'a')
+    typeInSearch('a');
 
     // Then: all matching items appear regardless of page — pagination is bypassed
     const matchingItems = LISTINGS.filter(
       l =>
-        l.title.toLowerCase().includes('ano') ||
-        l.institution.toLowerCase().includes('ano')
+        l.title.toLowerCase().includes('a') ||
+        l.institution.toLowerCase().includes('a')
     );
 
     // At minimum, items beyond page 1 that match must now be visible
