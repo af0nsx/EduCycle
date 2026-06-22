@@ -370,3 +370,15 @@ The team successfully implemented major UI/UX improvements, most notably the ful
 
 ---
 
+
+
+#### Pitch
+
+Todos os anos, milhares de estudantes gastam centenas de euros em livros e material escolar que só vão usar durante um semestre e que depois acabam esquecidos numa gaveta ou no lixo.
+
+É esse o problema que o EduCycle vem resolver: uma plataforma feita por estudantes para estudantes, onde podes comprar, vender, trocar ou até pedir emprestado material escolar usado desde livros do básico até manuais universitários.
+
+Com o EduCycle, podes filtrar por nível de ensino, escola ou disciplina, negociar diretamente por chat, agrupar artigos em packs com desconto, e fechar a transação em segurança com pagamento protegido até a entrega ser confirmada.
+
+Como estudantes entendemos as dificuldades de quem estuda, e construímos a solução que nós próprios precisávamos.
+
